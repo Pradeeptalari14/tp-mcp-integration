@@ -1,3 +1,6 @@
+[![Ecosystem](https://img.shields.io/badge/Portfolio%20Ecosystem-341%20Studios-6366f1.svg)](https://pradeeptalari.me/projects/)
+[![Architecture DAG](https://img.shields.io/badge/Architecture-DAG%20%26%20Course-10b981.svg)](https://pradeeptalari.me/tools/repo-learning/)
+
 # MCP & Tool Integration Studio
 
 This repository contains the target configuration and SRE runtime files compiled by the **MCP & Tool Integration Studio** dashboard module.
@@ -31,3 +34,6 @@ Scaffold Model Context Protocol (MCP) ecosystems. Expose custom tools, configure
 ## 🔐 Security & Best Practices
 * **Secret Isolation**: Use organization-level secrets (or SSM parameter hooks) rather than hardcoded environment variables inside files.
 * **Pull Request Lifecycles**: Protect default branch merges with validation checks before merging code changes.
+
+---
+*Synchronized with [MCP & Tool Integration Studio Studio](https://pradeeptalari.me/tools/mcp-integration/) & [Repository Learning DAG](https://pradeeptalari.me/tools/repo-learning/) — [Talari Pradeep Portfolio](https://pradeeptalari.me)*
